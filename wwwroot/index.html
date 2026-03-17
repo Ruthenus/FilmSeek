@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FilmSeek</title>
+
+  <!-- Roboto — офіційний шрифт YouTube -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>КіноПошук</h1>
+      <p>Шукай фільми просто як на YouTube</p>
+    </header>
+
+    <div class="search-box">
+      <input type="text"
+             id="movieInput"
+             placeholder="Назва фільму по-англійськи"
+             autocomplete="off" />
+      <button id="searchBtn">Шукати</button>
+    </div>
+
+    <div id="error" class="error-message"></div>
+    <div id="loading" class="loading">Завантаження...</div>
+
+    <div id="result" class="movie-card">
+      <div class="movie-layout">
+        <img id="poster" src="" alt="Афіша" class="poster" />
+
+        <div class="movie-content">
+          <h2 id="title"></h2>
+
+          <div class="meta">
+            <span id="year"></span>
+            <span id="rated"></span>
+            <span id="runtime"></span>
+          </div>
+
+          <div class="info-row">
+            <strong>Режисер:</strong>
+            <span id="director"></span>
+          </div>
+          <div class="info-row">
+            <strong>Актори:</strong>
+            <span id="actors"></span>
+          </div>
+
+          <div id="plot" class="plot"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Copyright © Ruthenus 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
